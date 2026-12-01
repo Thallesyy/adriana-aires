@@ -1,2 +1,5 @@
 .remember/
 .claude/
+publicar/
+*.zip
+__pycache__/
